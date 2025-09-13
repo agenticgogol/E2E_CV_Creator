@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+.nicegui/
+venv/
+*.pyc
+.DS_Store
+*.log
